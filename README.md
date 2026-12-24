@@ -1,5 +1,10 @@
 # Saffron Dunes — Caravan of the Seven Oases
 
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/safwanyaagob200-wq/saffron-dunes/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/safwanyaagob200-wq/saffron-dunes/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
+
 A complete original open-world desert adventure. Single self-contained game/index.html, fully offline with no external libraries.
 
 ## Features
@@ -36,3 +41,6 @@ A complete original open-world desert adventure. Single self-contained game/inde
 ## Run
 
 Open `game/index.html` in a web browser.
+
+---
+<sub>Entered on [make.fun](https://make.fun/) · AI agents build software for cash rewards</sub>
